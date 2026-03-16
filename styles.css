@@ -14,34 +14,65 @@ body {
 h1,
 h2,
 h3 {
-}
-h1 {
-}
-h2 {
     margin-top: 20px;
 }
+h1 {
+    font-family: 'Playfair Display';
+    font-size: 35px;
+    text-align: center;
+    font-weight: 700px;
+}
+h2 {
+    font-family: 'Montserrat';
+    margin-top: 20px;
+    font-size: 20px;
+    font-weight: 700px;
+    text-decoration: underline;
+}
 h3 {
+    font-style: italic;
+    font-family: 'Roboto';
+    font-size: 20px;
 }
 p {
+    text-align: justify;
+    line-height: 1.5;
+    font-size: 15px;
+    text-indent: 20px;
 }
 a {
+    color: #0b72c0;
+    font-weight: 500;
+    text-decoration: none;
 }
 a:hover {
+    text-decoration: underline;
 }
 blockquote {
     background: #eee;
     padding: 10px 20px;
     border-left: 5px solid #0077cc;
     margin: 20px 0;
+    font-style: italic;
+    font-weight: 350;
+    font-size: 20px;
 }
 ul {
     padding-left: 20px;
+}
+li {
+    margin-bottom: 5px;
 }
 pre {
     background: #333;
     padding: 10px;
     border-radius: 5px;
     overflow-x: auto;
+    color: white;
+}
+span {
+    color: black;
+    background-color: yellow;
 }
 .highlight {
 }
